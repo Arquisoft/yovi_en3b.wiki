@@ -43,9 +43,10 @@
 
 ## Related Links
 - Issues:
-  - Issue #1 – Project onboarding and scope analysis
-  - Issue #2 – GitHub workflow familiarization
-- Pull Requests: N/A
+  - [Issue #1 – Project onboarding and scope analysis](https://github.com/Arquisoft/Arquisoft/issues/1)
+  - [Issue #2 – GitHub workflow familiarization](https://github.com/Arquisoft/Arquisoft/issues/2)
+- Pull Requests:
+  - N/A
 - Architecture Decision Records:
-  - ADR-001 – Database technology selection
+  - [ADR-001 – Database technology selection](https://github.com/Arquisoft/Arquisoft/wiki/ADR-001-Database-Technology)
 
