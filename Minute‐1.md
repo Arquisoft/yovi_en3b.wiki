@@ -42,6 +42,10 @@
 - Communication channels will be established to support team coordination.
 
 ## Related Links
-- Issues: N/A
+- Issues:
+  - Issue #1 – Project onboarding and scope analysis
+  - Issue #2 – GitHub workflow familiarization
 - Pull Requests: N/A
-- Architecture Decision Records (ADR): To be added
+- Architecture Decision Records:
+  - ADR-001 – Database technology selection
+
