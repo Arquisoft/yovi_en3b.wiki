@@ -43,8 +43,8 @@
 
 ## Related Links
 - Issues:
-  - [Issue #1 – Project onboarding and scope analysis](https://github.com/Arquisoft/yovi_en3b/issues/1#issue-3884669342)
-  - [Issue #2 – GitHub workflow familiarization](https://github.com/Arquisoft/Arquisoft/issues/2)
+  - [Issue #1 – Project onboarding and scope analysis](https://github.com/Arquisoft/yovi_en3b/issues/1)
+  - [Issue #2 – GitHub workflow familiarization](https://github.com/Arquisoft/yovi_en3b/issues/2)
 - Pull Requests:
   - N/A
 - Architecture Decision Records:
