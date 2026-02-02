@@ -48,5 +48,6 @@
 - Pull Requests:
   - N/A
 - Architecture Decision Records:
-  - [ADR-001 – Database technology selection](https://github.com/Arquisoft/Arquisoft/wiki/ADR-001-Database-Technology)
+  - [ADR-001 – Database technology selection](ADR-001)
+
 
