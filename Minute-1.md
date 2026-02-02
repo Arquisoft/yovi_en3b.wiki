@@ -48,6 +48,6 @@
 - Pull Requests:
   - N/A
 - Architecture Decision Records:
-  - [ADR-001 – Database technology selection](ADR-001)
+  - [ADR-001 – Database technology selection](ADR‐001‐Database‐Technology)
 
 
