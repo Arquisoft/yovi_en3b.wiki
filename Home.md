@@ -1,5 +1,7 @@
 # GAME Y – Project Wiki
 
-## Minutes
-- [Minute 1](Minute-1)
+This wiki contains the documentation generated during the development of the GAME Y project for the Software Architecture course.  
+It includes meeting minutes, architectural decisions, and other relevant project-related information.
 
+## Meeting Minutes
+- [Minute 1](Minute-1)
