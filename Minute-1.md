@@ -19,9 +19,9 @@
 - **Task distribution**:
   - Documentation: worked in pairs.
   - Global documentation review: Elena.
-  - Backend development: Lucas and Marcos.
+  - Backend development: Lucas, Marcos and Ceyda.
   - Rust development: Luis and Elena.
-  - Frontend development: Ceyda and David.
+  - Frontend development:  Luis, Elena and David.
   - First minute draft: Elena.
 - **Project understanding**:
   - Read and analyze the lab assignment.
