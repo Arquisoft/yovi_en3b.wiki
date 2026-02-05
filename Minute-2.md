@@ -42,4 +42,4 @@
   - [Issue #1 – Database Schema Definition](https://github.com/Arquisoft/yovi_en3b/issues/)
   - [Issue #2 – Database Initial Setup](https://github.com/Arquisoft/yovi_en3b/issues/)
 - Pull Requests:
-  - 
+  - N/A
