@@ -39,7 +39,9 @@
 
 ## Related Links
 - Issues:
-  - [Issue #1 – Database Schema Definition](https://github.com/Arquisoft/yovi_en3b/issues/)
-  - [Issue #2 – Database Initial Setup](https://github.com/Arquisoft/yovi_en3b/issues/)
+  - [Issue #1 – Database Schema Definition](https://github.com/Arquisoft/yovi_en3b/issues/3)
+  - [Issue #2 – Database Initial Setup](https://github.com/Arquisoft/yovi_en3b/issues/6)
+  - [Issue #3 – Identify Stakeholders](https://github.com/Arquisoft/yovi_en3b/issues/4)
+  - [Issue #4 – Quality Attributes](https://github.com/Arquisoft/yovi_en3b/issues/5)
 - Pull Requests:
   - N/A
