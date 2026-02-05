@@ -12,39 +12,34 @@
 - Luis Sánchez De Posada (UO277488@uniovi.es)
 
 ## Review of Tasks from Previous Meetings
-- 
+- **Project understanding**: Completed (Mechanics and scope analyzed).
+- **GitHub onboarding**: Completed (Test project created, issues/branches workflow practiced).
+- **Communication channels**: Established.
 
 ## Agreements and Work Assignment (Open Issues)
-- arc24 practice inside the actual project. prepare the documentation (in two weeks is the delivery)=> the most points that we can do, focus on the fisrt seven points (priority ones)
-  - quality goals (should be an issue)
-  - stakeholders (should be an issue)
-  - arch constraints (issue or adr)
-  - context and scope
-  - solution strategy
-  - building block viem (level 1 and 2, some diagrams should appear)
-  - runtime view, flow of application, how info flows, think of a starting solution
-  - at least one deployement diagram (next week we are gonna deploy, try to have a first version already)
-  - rest of the points: start reading them 
-
-
-
+- **Backend**:
+  - Define the database schema (basic tables) and generate the data model.
+  - Initiate and launch the Database service.
+- **Frontend**:
+  - Define UX/UI and Quality of Life (QoL) features for the users:
+    - Multiplayer logic implementation.
+    - Game Y specific variants.
+    - In-game chat functionality.
+- **Documentation**:
+  - Each member will complete their assigned documentation section based on the workload.
+  - **Consolidation**: In the next session, individual documentation parts will be merged into a single cohesive document.
+  - Create at least one **Deployment Diagram** for the next session.
+  - Second minute draft: Marcos.
 
 ## Decisions Taken
-- We are using PostgreSQL for the database
-- We've discussed the basic tables for the DDBB
-- Prepare the structure of the proyect in orther to be able to include multiplayer features in the future.
-- Life quality decisions for the user (hints, chatgroup, undo, etc.)
-- Identification of stakeholders
-
+- **Database Engine**: PostgreSQL selected as the definitive database system.
+- **Architecture**: Project structure established to support future multiplayer scalability.
+- **UX Strategy**: Prioritized specific Quality of Life (QoL) features (hints, undo button, etc.).
+- **Stakeholders**: Target audience and project stakeholders have been identified and defined in the documentation.
 
 ## Related Links
 - Issues:
-  - [Issue # – ](https://github.com/Arquisoft/yovi_en3b/issues/)
-  - [Issue # – ](https://github.com/Arquisoft/yovi_en3b/issues/)
-
+  - [Issue #1 – Database Schema Definition](https://github.com/Arquisoft/yovi_en3b/issues/)
+  - [Issue #2 – Database Initial Setup](https://github.com/Arquisoft/yovi_en3b/issues/)
 - Pull Requests:
   - 
-- Architecture Decision Records:
-  - [ADR-00](ADR‐00)
-
-
