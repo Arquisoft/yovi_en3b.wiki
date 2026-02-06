@@ -9,7 +9,7 @@
 - Ceyda Tolunay (UO318869@uniovi.es)
 - Marcos José Sánchez (UO300022@uniovi.es)
 - Lucas Uña García (UO302165@uniovi.es)
-- Luis Sánchez De Posada (UO277488@uniovi.es)
+- Luis Sánchez De Posada Orihuela (UO277488@uniovi.es)
 
 ## Review of Tasks from Previous Meetings
 - **Project understanding**: Completed (Mechanics and scope analyzed).
