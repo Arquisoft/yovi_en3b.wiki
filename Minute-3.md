@@ -1,4 +1,4 @@
-# Meeting Minutes 2 – GAME Y
+# Meeting Minutes 3 – GAME Y
 
 ## Date
 2026-02-12
@@ -12,30 +12,42 @@
 - Luis Sánchez De Posada Orihuela (UO277488@uniovi.es)
 
 ## Review of Tasks from Previous Meetings
-- **Project understanding**: Completed (Mechanics and scope analyzed).
+- **Database Management**: Completed (Database schema and data model completed. Currently working).
 - **GitHub onboarding**: Completed (Test project created, issues/branches workflow practiced).
-- **Communication channels**: Established.
+- **Documentation**: Almost finished.
 
 ## Agreements and Work Assignment (Open Issues)
 - **Backend**:
-  - Define the database schema (basic tables) and generate the data model.
+  - Merge changes of the currently working Database on our develop branch.
   - Initiate and launch the Database service.
+  - Finish final documentation related to backend.
 - **Frontend**:
-  - Define UX/UI and Quality of Life (QoL) features for the users:
-    - Multiplayer logic implementation.
-    - Game Y specific variants.
-    - In-game chat functionality.
+  - Specific features to be implemented:
+    - Multiplayer logic implementation: postposed.
+    - Game Y specific variants: easy, medium, hard.
+    - Hints (AI feature).
+    - In-game chat functionality. Video chat: discarded.
+- **Together**:
+  -Ranking functionality: we agreed to develop a ranking feature. For such a purpose, backend may need to adapt the database and front end make decisions about presentation layer. Only information about winrate: won matches against played. 
 - **Documentation**:
-  - Each member will complete their assigned documentation section based on the workload.
+  - Each member will complete revise and finish documentation in which they were working on.
   - **Consolidation**: In the next session, individual documentation parts will be merged into a single cohesive document.
-  - Create at least one **Deployment Diagram** for the next session.
-  - Second minute draft: Marcos.
+  - Second minute draft: Luis.
+- **Pull request organization**:
+  - Since we divided the work on two groups, pull requests related to a specific topic will be reiviewed by the members of that group.
+
+
+## Sugested Decisions
+- **Data transfer**: usage of Data Transfer Objects (DTOs).
+
 
 ## Decisions Taken
-- **Database Engine**: PostgreSQL selected as the definitive database system.
-- **Architecture**: Project structure established to support future multiplayer scalability.
-- **UX Strategy**: Prioritized specific Quality of Life (QoL) features (hints, undo button, etc.).
-- **Stakeholders**: Target audience and project stakeholders have been identified and defined in the documentation.
+- **Documentation**: 
+   - Elena will do 11. Risks and Technical Debt of the documentation. 
+   - David will finish 3.2 Technical Context.
+   - The rest will finish documentation on agreement.
+- **Database**:
+   -Access and security technologies: env database password and user.
 
 ## Related Links
 - Issues:
