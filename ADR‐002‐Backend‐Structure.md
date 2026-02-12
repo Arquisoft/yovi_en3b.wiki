@@ -4,12 +4,12 @@
 Accepted
 
 ## Context
-After deciding which database the team will use, we have thought about the structure of the backend files and packages.
+After selecting the SQL database, we needed to define how to organize the source code of the backend service.
 
 ## Decision
-The team decided to divide the whole stack into components, which do not share files with others, and split each component into 3 layers: entry-points, domain and data-access. 
+The team decided to divide the whole stack into independent components, and split each component into 3 layers: _entry-points_, _domain_ and _data-access_. 
 
 ## Consequences
-- Each component is isolated from other and there are not dependencies between them.
-- If a change is needed it will be easier to find the corresponding file. Same happens if in a future a component is no longer needed and can be removed.
-
+* **High Cohesion**: All code related to a specific feature is located in one folder.
+* **Maintainability**: It is easier to make changes without affecting other parts of the system.
+* **Scalability**: If a component becomes too large or complex, it can be easily extracted/divided since it is already isolated.
