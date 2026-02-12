@@ -1,4 +1,4 @@
-# ADR-001: Database Technology Selection
+# ADR‐002‐Backend‐Structure
 
 ## Status
 Accepted
