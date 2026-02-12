@@ -47,7 +47,9 @@
    - David will finish 3.2 Technical Context.
    - The rest will finish documentation on agreement.
 - **Database**:
-   -Access and security technologies: env database password and user.
+   - Access and security technologies: env database password and user.
+   - Organize the backend into components and for each component, create 3 layers.
+
 
 ## Related Links
 - Issues:
