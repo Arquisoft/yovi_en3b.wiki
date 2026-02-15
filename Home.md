@@ -11,4 +11,4 @@ It includes meeting minutes, architectural decisions, and other relevant project
 ## Architecture Decision Records
 - [ADR-001 – Database technology selection](ADR‐001‐Database‐Technology)
 - [ADR-002 – Backend structure](ADR‐002‐Backend‐Structure)
-- [ADR-003 – PostgreSQL](PostgreSQL)
+- [ADR-003 – PostgreSQL](ADR‐002‐PostgreSQL)
