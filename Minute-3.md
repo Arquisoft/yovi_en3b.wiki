@@ -56,3 +56,5 @@
   - [Issue #16 – Risks and Technical Debts](https://github.com/Arquisoft/yovi_en3b/issues/16)
 - Pull Requests:
   - N/A
+- Architectural decision records:
+  -[ADR‐003‐PostgreSQL](ADR‐003‐PostgreSQL)
