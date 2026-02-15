@@ -57,4 +57,4 @@
 - Pull Requests:
   - N/A
 - Architectural decision records:
-  - [ADR‐002‐Backend-Structure](ADR‐002‐Backend-Structure)
+  - [ADR‐002‐Backend‐Structure](ADR‐002‐Backend‐Structure)
