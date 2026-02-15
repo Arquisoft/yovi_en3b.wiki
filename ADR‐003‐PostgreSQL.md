@@ -1,4 +1,4 @@
-# ADR‐002‐Backend‐Structure
+# ADR‐003‐PostgreSQL
 
 ## Status
 Accepted
