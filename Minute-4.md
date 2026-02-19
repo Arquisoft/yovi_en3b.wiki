@@ -46,10 +46,10 @@
 
 ## Related Links
 
-### Issues
-[Issue #44 – Initialize and implement Users Table (Lucas)](https://github.com/Arquisoft/yovi_en3b/issues/44)
-[Issue #45 – Initialize and implement Matches Table (Ceyda)](https://github.com/Arquisoft/yovi_en3b/issues/45)
-[Issue #46 – Initialize and implement GameSave Table (Marcos)](https://github.com/Arquisoft/yovi_en3b/issues/46)
+- Issues:
+  - [Issue #44 – Initialize and implement Users Table (Lucas)](https://github.com/Arquisoft/yovi_en3b/issues/44)
+  - [Issue #45 – Initialize and implement Matches Table (Ceyda)](https://github.com/Arquisoft/yovi_en3b/issues/45)
+  - [Issue #46 – Initialize and implement GameSave Table (Marcos)](https://github.com/Arquisoft/yovi_en3b/issues/46)
 
 ### Pull Requests
 - N/A
