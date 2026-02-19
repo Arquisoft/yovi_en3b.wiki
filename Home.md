@@ -13,3 +13,4 @@ It includes meeting minutes, architectural decisions, and other relevant project
 - [ADR-001 – Database technology selection](ADR‐001‐Database‐Technology)
 - [ADR-002 – Backend structure](ADR‐002‐Backend‐Structure)
 - [ADR-003 – PostgreSQL](ADR‐003‐PostgreSQL)
+- [ADR-004 – Selection of Mock Database for Testing](ADR‐003‐Selection of Mock Database for Testing)
