@@ -50,6 +50,9 @@
   - [Issue #44 – Initialize and implement Users Table (Lucas)](https://github.com/Arquisoft/yovi_en3b/issues/44)
   - [Issue #45 – Initialize and implement Matches Table (Ceyda)](https://github.com/Arquisoft/yovi_en3b/issues/45)
   - [Issue #46 – Initialize and implement GameSave Table (Marcos)](https://github.com/Arquisoft/yovi_en3b/issues/46)
+  - [Issue #47 – Setup Mock Database for unit testing](https://github.com/Arquisoft/yovi_en3b/issues/47)
+  - [Issue #48 – Redraw diagrams for consistency](https://github.com/Arquisoft/yovi_en3b/issues/48)
+  - [Issue #49 – Develop Login Screen prototype and Game screenshots](https://github.com/Arquisoft/yovi_en3b/issues/49) 
 
 ### Pull Requests
 - N/A
