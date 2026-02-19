@@ -47,6 +47,9 @@
 ## Related Links
 
 ### Issues
+- **Issue #44**: [DB] Initialize and implement Users Table (Lucas)
+- **Issue #45**: [DB] Initialize and implement Matches Table (Ceyda)
+- **Issue #46**: [DB] Initialize and implement GameSave Table (Marcos)
 
 
 ### Pull Requests
