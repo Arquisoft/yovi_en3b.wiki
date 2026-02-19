@@ -58,3 +58,4 @@
 - N/A
 
 ### Architectural Decision Records (ADRs)
+- [ADR-004 – Mock Database for Testing](ADR‐004‐Mock‐Database‐for‐Testing)
