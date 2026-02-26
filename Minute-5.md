@@ -19,6 +19,7 @@
 ## Agreements and Work Assignment (Open Issues)
 - **Backend**:
   - Ranking: We have to create a new table in the database to save the points of each user, so later on we could create a ranking table. We also have to create the corresponding repository, service and controller.
+  - Create a field photo in the users table.
 - **Frontend**:
   - User profile panel with its photo, name, ... .
   - Initiate the implementation of the game board, so for the next class we will have something visual.
