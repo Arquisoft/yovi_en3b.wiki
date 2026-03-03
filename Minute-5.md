@@ -38,4 +38,4 @@
 - Pull Requests:
   - N/A
 - Architecture Decision Records:
-  - N/A
+  - [ADR-005 – Backend programming paradigm](ADR‐005‐Backend-programming-paradigm)
