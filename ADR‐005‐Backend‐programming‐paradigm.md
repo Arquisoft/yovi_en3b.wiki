@@ -1,4 +1,4 @@
-# ADR‐005‐Backend programming paradigm
+# ADR‐005‐Backend-programming-paradigm
 
 ## Status
 Accepted
