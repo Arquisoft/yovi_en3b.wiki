@@ -22,6 +22,9 @@
 ## Agreements and Work Assignment (Open Issues)
 - **Backend**:
   - Add functionality to save the games to the DB
+  - Creates the DTOs
+  - Make the database available in the cloud
+  - Fix the errors so it connects with front-end
 - **Frontend**:
   - **Creation of the board and the functionality**: Now that the board page has been created, the board should now be the priority
   - **Create tests to increase coverage**: Have at least around a general 70% coverage
