@@ -13,8 +13,8 @@
 
 ## Review of Tasks from Previous Meetings
 - **Backend**
-    - **Ranking**
-    - **Photo field in users table**
+    - **Ranking**: Being worked on
+    - **Photo field in users table**: Being worked on
 - **Frontend**
     - **User profile with its photo, name...**: Already done but will change the predefined photos for user-inputted photos
     - **Initiate the implementation of the board**: The page about the board has been created, and for next week the board will (surely) be working
