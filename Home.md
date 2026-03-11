@@ -17,3 +17,4 @@ It includes meeting minutes, architectural decisions, and other relevant project
 - [ADR-003 – PostgreSQL](ADR‐003‐PostgreSQL)
 - [ADR-004 – Mock Database for Testing](ADR‐004‐Mock‐Database‐for‐Testing)
 - [ADR-005 – Backend programming paradigm](ADR‐005‐Backend-programming-paradigm)
+- [ADR‐006 – Game Save Architecture](ADR‐006‐Game-Save-Architecture)
