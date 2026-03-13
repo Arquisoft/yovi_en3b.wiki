@@ -35,6 +35,7 @@
   - [Issue #118 – Bot Revolution](https://github.com/Arquisoft/yovi_en3b/issues/118)
   - [Issue #120 – Pre‑game Configuration Menu](https://github.com/Arquisoft/yovi_en3b/issues/120)
   - [Issue #121 – Difficulty‑Based Timer System for Matches](https://github.com/Arquisoft/yovi_en3b/issues/121)
+  - [Issue #122 - Documentation Improvement and Update](https://github.com/Arquisoft/yovi_en3b/issues/122)
 
 ### General
 - Main priority for this week: **improving and updating the project documentation**, ensuring all implemented features, decisions, and architectural aspects are properly included.
