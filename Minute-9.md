@@ -55,7 +55,7 @@
 ---
 
 ### Testing:
-- Develop comprehensive integration tests for the entire program, covering as much logic as possible.
+- Develop comprehensive [integration tests](https://github.com/Arquisoft/yovi_en3b/issues/135) for the entire program, covering as much logic as possible.
 
 ---
 
