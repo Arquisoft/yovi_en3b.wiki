@@ -12,6 +12,7 @@ It includes meeting minutes, architectural decisions, and other relevant project
 - [Minute 6](Minute-6)
 - [Minute 7](Minute-7)
 - [Minute 8](Minute-8)
+- [Minute 9](Minute-9)
 
 ## Architecture Decision Records
 - [ADR-001 – Database technology selection](ADR‐001‐Database‐Technology)
