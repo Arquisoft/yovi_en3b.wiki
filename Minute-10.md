@@ -32,7 +32,7 @@
 ### Git workflow:
 - Strictly avoid merging PRs and making heavy commits 1 day before a checkpoint to prevent conflicts.
 
-### Teanwork:
+### Teamwork:
 - Pay attention to contribution limits to keep the team's workload balanced.
 
 ---
