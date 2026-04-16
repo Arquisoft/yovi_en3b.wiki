@@ -69,3 +69,4 @@
 
 ## Additional Tasks (if time allows)
 - Implement the chat with the LLM.
+- Make the application meet with the https protocol
