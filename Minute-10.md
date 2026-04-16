@@ -1,7 +1,7 @@
 # Meeting Minutes 10 – GAME Y
 
 ## Date
-2026‑04‑9
+2026‑04‑09
 
 ## Participants
 - Elena Quintes (UO269665@uniovi.es)
