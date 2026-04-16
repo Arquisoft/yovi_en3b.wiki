@@ -48,13 +48,7 @@
 ---
 
 ## IMPORTANT – For next week
-- Frontend fully connected to the database displaying real data.
-- Bot integration completely functional in the UI.
-- Ranking and History screens finished.
-- Backend repositories cleaned of business logic (moved to services).
-- Documentation entirely finished (Sections 10 and 12).
-
-
-## Additional Tasks (if time allows)
-- Add sound effects and other multimedia details to improve the game's feel.
-- Complete the Turkish internationalization.
+- Adjust the UI according to the points previously mentioned.
+- Fix the documentation with the improvements commented by the teacher.
+- Implementation of a token-based authentication.
+- Improve the testing coverage to not be too close to the 80%.
