@@ -8,7 +8,7 @@ The GAME Y project requires persistent data storage to support game-related info
 At this early stage of the project, a decision about the database technology is needed to guide further architectural and implementation decisions.
 
 ## Decision
-The team decided to use a SQL-based relational database as the persistence technology for the project.
+The team decided to use a SQL-based relational database as the persistence technology for the project because we can fix an schema for the tables and we are very used to use it in the projects.
 
 ## Consequences
 - The data model will follow a relational structure.
